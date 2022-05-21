@@ -1,0 +1,1 @@
+Returns true if an unbroken ray can be drawn from a specified origin to a specified target.
